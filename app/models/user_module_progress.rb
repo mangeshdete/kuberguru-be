@@ -1,0 +1,2 @@
+class UserModuleProgress < ApplicationRecord
+end

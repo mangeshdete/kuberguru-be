@@ -1,0 +1,2 @@
+class UserChapterProgress < ApplicationRecord
+end

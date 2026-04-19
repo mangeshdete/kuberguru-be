@@ -1,0 +1,2 @@
+class LearningModule < ApplicationRecord
+end
