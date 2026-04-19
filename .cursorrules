@@ -1,0 +1,39 @@
+# KuberGuru Development Rules
+
+## Code Style
+- Follow Rubocop defaults
+- Use strong_params in controllers
+- Keep controllers thin, models fat
+- Write descriptive variable names
+
+## Database & Queries
+- ALWAYS use eager loading: `.includes()` to avoid N+1
+- Add database indexes on foreign keys
+- Use `find_by` not `where().first`
+
+## Rails Conventions
+- Use `before_action` for auth/setup
+- Validations in models, not controllers
+- Use scopes for common queries
+- Enum over string booleans
+
+## API Responses
+- Return JSON with proper HTTP status codes
+- Handle errors with rescue_from
+- Use serializers for complex JSON
+
+## Testing (when we add it)
+- Write model validations tests
+- Test API endpoints
+- Test edge cases
+
+## Performance
+- Pagination for large lists (kaminari/pagy)
+- Background jobs for slow tasks (Sidekiq)
+- Cache frequently accessed data
+
+## Security
+- Never trust user input
+- Use strong_params everywhere
+- Sanitize before display
+- CORS configured properly
